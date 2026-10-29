@@ -1,0 +1,1 @@
+Estaciona Aí — Sistema de Gestão e Compartilhamento Inteligente de Garagens • Trabalho de Conclusão de Curso (TCC) • Curso Técnico em Desenvolvimento de Sistemas — Escola SENAI Suíço-Brasileira "Paulo Ernesto Tolle" (São Paulo, 2026) • Orientadora: Profa. Fiama Brenda Santos.
